@@ -1,5 +1,30 @@
 Package: cfx-audio
 Architecture: arm64
+Version: 0.1.0~alpha5.1
+Priority: optional
+Section: sound
+Maintainer: JoeSparkx Software <90148778+JoeSparkx@users.noreply.github.com>
+Installed-Size: 91360
+Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2), libpipewire-0.3-0t64 (>= 0.3.6), libstdc++6 (>= 13.1), libxkbcommon0 (>= 0.5.0), pipewire, wireplumber, systemd, init-system-helpers (>= 1.66), libwayland-client0, libwayland-cursor0, fontconfig
+Recommends: pipewire-pulse, libvulkan1, libegl1, libgl1, xdg-desktop-portal
+Conflicts: cosmic-audio-fx
+Filename: pool/arm64/cfx-audio_0.1.0~alpha5.1_arm64.deb
+Size: 22327232
+MD5sum: 0e00aab04e86d46eddac6c7eeae8c0fb
+SHA1: 0d7e91bce09802c1dd79a8c9bbcce5223c87ce32
+SHA256: adc496ff95cf7933b2f05cd53f85060d4bda6c2994da7ab4f415918ff0144208
+SHA512: 3e92411226fa1819b881236f24c0481a388899b2a342e3a07cae4784b1d1ed6099bf7d149b8621961b57bc5efd65070ef73fec640b44ca6619bdf3ebbd90c6b8
+Homepage: https://github.com/JoeSparkx-Software/CFX-Audio
+Description: System-wide audio enhancement for Linux
+ CFX Audio provides real-time audio enhancement,
+ equalisation, audio presets and system-wide PipeWire
+ integration through a native graphical application.
+ .
+ Includes a persistent background audio engine and a
+ command-line control interface.
+
+Package: cfx-audio
+Architecture: arm64
 Version: 0.1.0~alpha5
 Priority: optional
 Section: sound

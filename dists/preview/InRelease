@@ -4,42 +4,42 @@ Hash: SHA512
 Architectures: amd64 arm64
 Codename: preview
 Components: main
-Date: Mon, 21 Dec 2026 08:05:04 +0000
+Date: Mon, 21 Dec 2026 20:06:32 +0000
 Description: CFX Audio preview releases
 Label: CFX Audio Preview
 Origin: JoeSparkx Software
 Suite: preview
 MD5Sum:
- eb6ff53cb319c9400f7d128e06fbe1a2             1262 main/binary-amd64/Packages
- 67562af464da72b4c389857eef968b92              806 main/binary-amd64/Packages.gz
- 52b7e502944e82142dd271bcb42b15e3             1262 main/binary-arm64/Packages
- 6e7b687a032fc448e25a8fa2655725c7              811 main/binary-arm64/Packages.gz
+ 4e5c3c6c8fc782d7bb3a1bed94741351             2528 main/binary-amd64/Packages
+ 2e00995431745f0e13215da93e662577             1014 main/binary-amd64/Packages.gz
+ cba6d1a2582280663a55498799d69c78             2528 main/binary-arm64/Packages
+ 624135d4dc1a1efd5c05ff5f58847efa             1016 main/binary-arm64/Packages.gz
 SHA1:
- 61cd809c1b952ec158ea96d40e1e82357d8175ea             1262 main/binary-amd64/Packages
- edbc2cb68054a3fb9db7140eb54aa38632a658c2              806 main/binary-amd64/Packages.gz
- a91857af077d80eb9e136375849c6e5c46f48536             1262 main/binary-arm64/Packages
- 63cee4560d07cb3748c7eafe601740c6342f340b              811 main/binary-arm64/Packages.gz
+ 85a76aea82e34322ea487f3180b495dab259ee2f             2528 main/binary-amd64/Packages
+ fce45d16a04a83115568c2b150e61fc92a3759b2             1014 main/binary-amd64/Packages.gz
+ b06dba616fa41e1002462e144d21712794617688             2528 main/binary-arm64/Packages
+ 84dc3e8e6fd5fdbcdeb9f0ad4bff82ed3fbb778a             1016 main/binary-arm64/Packages.gz
 SHA256:
- 0fe1a81d422fcd3bb600e621cc580460d70baf182116e03f5e4b3d52fdb2c8a8             1262 main/binary-amd64/Packages
- 6fa41c4d6d3f7184deed3683cfd43adcc3728c8b67efa9d88ab008f8725f3014              806 main/binary-amd64/Packages.gz
- 0a9bda039f8181134e77a0d28fddb8dbf94d1923f18d52ef1778f1b102aa3c20             1262 main/binary-arm64/Packages
- d7a71aea22aa2ff7440efd9c98106e947222bde704dd147c581599bc19d23c44              811 main/binary-arm64/Packages.gz
+ 3020170b72539c25d4428d74eb502df9dab8b8017e7ceeed7f1fae90eb8bfb74             2528 main/binary-amd64/Packages
+ 5b09bebd8e3a47d21a6a539a2c09764cd6ddd9b02ac23228c4dd744599d5ab3e             1014 main/binary-amd64/Packages.gz
+ b9be61045af7ef7a99ad9bc801926c183686def8bc8c591489041f627ab4fe94             2528 main/binary-arm64/Packages
+ 5d6be6f10898f3aae3d82392bd80be47b0d5a28e864ec5e9c0577bc8eb43a0c2             1016 main/binary-arm64/Packages.gz
 SHA512:
- 0b57f64db0aa216e9d3277e32046b8bd208721b1d82a562ac7595e3bf1dcd016a72abe2145759866d9e8db28dc9eca7896385bba2b60cad0d4bc3fdfbf3ece3a             1262 main/binary-amd64/Packages
- 9bf4ccab7a0c48e3b87ac87c41341078ae777efcead11dda921ba96c8e6abda69ed691dae5f8d311f9131bd77ba7a8e1a4b31d3928544c3d2b94a93abac36195              806 main/binary-amd64/Packages.gz
- 69b5757d28c7895135a4ea3ae2c15132c3bde6f8dd0d296cd1c38f6ecc101a91b33fe6a03e0704e10680ee0c7004b2c686680816a20014555ac401b0e5e98ca3             1262 main/binary-arm64/Packages
- 753c1858f1fe3cc5531d3766e45665205bd09c8e7606e0ab0ae0b3efb2175631e47698db30ef06838c4f4f44a5c5226a0897d97e4e9b68b1f7d2375e73bf989f              811 main/binary-arm64/Packages.gz
+ 7b8430ce7e4345228b3f310d5f603950836ccb9498930e62dc8860c3b80153f07bae72626429f3e57798cda7c7c4a4b73851a35f4a0201ed2af83e9311c9b815             2528 main/binary-amd64/Packages
+ 6580de950ed2fc86805b1798bb405c493eb8d6842f5863567c9de9bbde40660f34de246bbce44acaff449f4a1566638b4d734d693307043092d3e0b8e13600c5             1014 main/binary-amd64/Packages.gz
+ 359c40c179444aa35d7a0c3fc4cfeed7dbf68b3879d6a1c00248a355274ca9b1a4a34cc4f801428a7b50171053ecb41b07c61d2be3e9c4262210ad47455e8b28             2528 main/binary-arm64/Packages
+ d23fa59be96c49f45bad5812c70a4b596efbf53afb0ba59906171e067d3ee36ef80a4f4b8b71ff0c78b779576e540e2d7cdc5c7db8615e42bec2c0fb3a32d621             1016 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEEaWgx4pzrWVTkuPYUm0gGK2vZF3IFAmso3bYACgkQm0gGK2vZ
-F3IV1wwAlO5nAaf6eNhjoTdF9tKDumgUO84ll25ZVfSnj102aeQOzV6GhGtN51Ci
-9d+QMKnyV0l4kPfbJvmWwBYMWJ7xzeFLOoFQWIiiyja9UxG/KBnOLe/7msYLaUX1
-rg0af9ZGMAqGfemnmh3XSl0G0xaKdbQIjcstPk54WpjtCWc2LpkRpX9zkgQ9CSkt
-NIgaw6kxdZnqQ07qy96lU/njmnvM9eWWu439GCLHPE6MadWREPK6WB7mJ2UJVyGv
-PgM1Z3dHtLcPzZRfh7gEUEJKpWJAiQtMUFeLLaO5uyFGb6Dtu5uFvSZ9R7+8YKFB
-4lhX6JXlE3ywmo8+rX2/JSBm8G1EpMGSKPBzj1hdnupTCJtvKg8xqeNia3NJdV1U
-i1cXBPjiwKg2OSfMYwsMT8B384reSCuZsRG5duFdoQqYdBjCkOWyMuV71FeBxPru
-RZ/WVqqJ57HWHR9hmo9Qp1QR/cB+XN2wHfQiNQKg8+/Hrq6fdDFYDjnf/oRvBgM5
-3nMtz66q
-=GJ55
+iQGzBAEBCgAdFiEEaWgx4pzrWVTkuPYUm0gGK2vZF3IFAmsphsgACgkQm0gGK2vZ
+F3Jt7AwAjxYY2NDqKj4PUrJt6b/g/ZjoZ7sHp8Z1PWmhkQUMhBxXYptMcw8QM/LM
+1X4UF2l/69dB2xcCESGFsPlIS++Nzj097Nw+K2dsfTIhdqtPV8Mi4x1yRow2yxt7
+u4adnaR2Z/RoC0EaKefwk8Xvi+tCiOl4VIWEPmmCd5qm4VoxQpNlbhyWdAiQo/tP
+0WGUnbPSwcA7f90nBJwnZxkdbv8dnnmpeT5NZEkeeXgal2PmzXJrI4G+92UpvLcy
+rK6iLHOzdx8Sei0Y6LIy9RxlvYx1JPFVFr2vS93hZ4+TcYRRfAkqx9KmQcdEITXs
+Wtz7Guct9LIDzNlHvPzXtTGupvExbpPoJwOiLQq1Ap1VNCNlXzqjWOtEM2fm30R2
+0YcNs5LoipqD2vj8vi32gphNlGW1PfZ889RYN6hHxyKR2Yf2YRUh/RbZR5wM+w+4
+lnjhkNwK+2ihqQ5SiTWCygkRFpte7y9O5a/PCN+MJoqq3foRiUOIb/801C+4xPFD
+VNdFqMVZ
+=2JMc
 -----END PGP SIGNATURE-----
