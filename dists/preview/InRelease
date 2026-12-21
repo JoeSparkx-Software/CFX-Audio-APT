@@ -1,0 +1,45 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 arm64
+Codename: preview
+Components: main
+Date: Mon, 21 Dec 2026 08:05:04 +0000
+Description: CFX Audio preview releases
+Label: CFX Audio Preview
+Origin: JoeSparkx Software
+Suite: preview
+MD5Sum:
+ eb6ff53cb319c9400f7d128e06fbe1a2             1262 main/binary-amd64/Packages
+ 67562af464da72b4c389857eef968b92              806 main/binary-amd64/Packages.gz
+ 52b7e502944e82142dd271bcb42b15e3             1262 main/binary-arm64/Packages
+ 6e7b687a032fc448e25a8fa2655725c7              811 main/binary-arm64/Packages.gz
+SHA1:
+ 61cd809c1b952ec158ea96d40e1e82357d8175ea             1262 main/binary-amd64/Packages
+ edbc2cb68054a3fb9db7140eb54aa38632a658c2              806 main/binary-amd64/Packages.gz
+ a91857af077d80eb9e136375849c6e5c46f48536             1262 main/binary-arm64/Packages
+ 63cee4560d07cb3748c7eafe601740c6342f340b              811 main/binary-arm64/Packages.gz
+SHA256:
+ 0fe1a81d422fcd3bb600e621cc580460d70baf182116e03f5e4b3d52fdb2c8a8             1262 main/binary-amd64/Packages
+ 6fa41c4d6d3f7184deed3683cfd43adcc3728c8b67efa9d88ab008f8725f3014              806 main/binary-amd64/Packages.gz
+ 0a9bda039f8181134e77a0d28fddb8dbf94d1923f18d52ef1778f1b102aa3c20             1262 main/binary-arm64/Packages
+ d7a71aea22aa2ff7440efd9c98106e947222bde704dd147c581599bc19d23c44              811 main/binary-arm64/Packages.gz
+SHA512:
+ 0b57f64db0aa216e9d3277e32046b8bd208721b1d82a562ac7595e3bf1dcd016a72abe2145759866d9e8db28dc9eca7896385bba2b60cad0d4bc3fdfbf3ece3a             1262 main/binary-amd64/Packages
+ 9bf4ccab7a0c48e3b87ac87c41341078ae777efcead11dda921ba96c8e6abda69ed691dae5f8d311f9131bd77ba7a8e1a4b31d3928544c3d2b94a93abac36195              806 main/binary-amd64/Packages.gz
+ 69b5757d28c7895135a4ea3ae2c15132c3bde6f8dd0d296cd1c38f6ecc101a91b33fe6a03e0704e10680ee0c7004b2c686680816a20014555ac401b0e5e98ca3             1262 main/binary-arm64/Packages
+ 753c1858f1fe3cc5531d3766e45665205bd09c8e7606e0ab0ae0b3efb2175631e47698db30ef06838c4f4f44a5c5226a0897d97e4e9b68b1f7d2375e73bf989f              811 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQGzBAEBCgAdFiEEaWgx4pzrWVTkuPYUm0gGK2vZF3IFAmso3bYACgkQm0gGK2vZ
+F3IV1wwAlO5nAaf6eNhjoTdF9tKDumgUO84ll25ZVfSnj102aeQOzV6GhGtN51Ci
+9d+QMKnyV0l4kPfbJvmWwBYMWJ7xzeFLOoFQWIiiyja9UxG/KBnOLe/7msYLaUX1
+rg0af9ZGMAqGfemnmh3XSl0G0xaKdbQIjcstPk54WpjtCWc2LpkRpX9zkgQ9CSkt
+NIgaw6kxdZnqQ07qy96lU/njmnvM9eWWu439GCLHPE6MadWREPK6WB7mJ2UJVyGv
+PgM1Z3dHtLcPzZRfh7gEUEJKpWJAiQtMUFeLLaO5uyFGb6Dtu5uFvSZ9R7+8YKFB
+4lhX6JXlE3ywmo8+rX2/JSBm8G1EpMGSKPBzj1hdnupTCJtvKg8xqeNia3NJdV1U
+i1cXBPjiwKg2OSfMYwsMT8B384reSCuZsRG5duFdoQqYdBjCkOWyMuV71FeBxPru
+RZ/WVqqJ57HWHR9hmo9Qp1QR/cB+XN2wHfQiNQKg8+/Hrq6fdDFYDjnf/oRvBgM5
+3nMtz66q
+=GJ55
+-----END PGP SIGNATURE-----
