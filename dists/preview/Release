@@ -1,28 +1,28 @@
 Architectures: amd64 arm64
 Codename: preview
 Components: main
-Date: Mon, 21 Dec 2026 20:06:32 +0000
+Date: Wed, 23 Dec 2026 11:41:09 +0000
 Description: CFX Audio preview releases
 Label: CFX Audio Preview
 Origin: JoeSparkx Software
 Suite: preview
 MD5Sum:
- 4e5c3c6c8fc782d7bb3a1bed94741351             2528 main/binary-amd64/Packages
- 2e00995431745f0e13215da93e662577             1014 main/binary-amd64/Packages.gz
- cba6d1a2582280663a55498799d69c78             2528 main/binary-arm64/Packages
- 624135d4dc1a1efd5c05ff5f58847efa             1016 main/binary-arm64/Packages.gz
+ 60da6926b14bcb8444952806f1e27948             3794 main/binary-amd64/Packages
+ e0fdbfc8b450c70634469dfae2648ede             1213 main/binary-amd64/Packages.gz
+ e03cccd7b2785cc0521d42cdb6b38189             3794 main/binary-arm64/Packages
+ e5e6d7122c080e2e7e6c0c08a05799b0             1215 main/binary-arm64/Packages.gz
 SHA1:
- 85a76aea82e34322ea487f3180b495dab259ee2f             2528 main/binary-amd64/Packages
- fce45d16a04a83115568c2b150e61fc92a3759b2             1014 main/binary-amd64/Packages.gz
- b06dba616fa41e1002462e144d21712794617688             2528 main/binary-arm64/Packages
- 84dc3e8e6fd5fdbcdeb9f0ad4bff82ed3fbb778a             1016 main/binary-arm64/Packages.gz
+ c7d0d19b3129fcc0ef5d813cd2e396344d032b38             3794 main/binary-amd64/Packages
+ 6bceef1a0e3394b2cccea8ecba944d698ca06bb0             1213 main/binary-amd64/Packages.gz
+ 9aada8d57a91a1ae39c68bed1fd3e19702f0f877             3794 main/binary-arm64/Packages
+ 35a38d8b9d9c34926085741aaa0143b2dbad2a17             1215 main/binary-arm64/Packages.gz
 SHA256:
- 3020170b72539c25d4428d74eb502df9dab8b8017e7ceeed7f1fae90eb8bfb74             2528 main/binary-amd64/Packages
- 5b09bebd8e3a47d21a6a539a2c09764cd6ddd9b02ac23228c4dd744599d5ab3e             1014 main/binary-amd64/Packages.gz
- b9be61045af7ef7a99ad9bc801926c183686def8bc8c591489041f627ab4fe94             2528 main/binary-arm64/Packages
- 5d6be6f10898f3aae3d82392bd80be47b0d5a28e864ec5e9c0577bc8eb43a0c2             1016 main/binary-arm64/Packages.gz
+ acf2480ac23ee74d130f7bd81fdfce99590af2899a6fdd016e3f85fff079dcec             3794 main/binary-amd64/Packages
+ a70b3dd4483fa946a74ea3be18b8ed5689945dda91f1fb16a7eb858120cf4c59             1213 main/binary-amd64/Packages.gz
+ 449c5bd7aeef7f6fcad4fa42c7fadc00378d435615b66329295ac2cfdf300860             3794 main/binary-arm64/Packages
+ f3a5cadf0976e843baac74c9bd49ed47b454bf6f10afefd396cab4a9815cccd2             1215 main/binary-arm64/Packages.gz
 SHA512:
- 7b8430ce7e4345228b3f310d5f603950836ccb9498930e62dc8860c3b80153f07bae72626429f3e57798cda7c7c4a4b73851a35f4a0201ed2af83e9311c9b815             2528 main/binary-amd64/Packages
- 6580de950ed2fc86805b1798bb405c493eb8d6842f5863567c9de9bbde40660f34de246bbce44acaff449f4a1566638b4d734d693307043092d3e0b8e13600c5             1014 main/binary-amd64/Packages.gz
- 359c40c179444aa35d7a0c3fc4cfeed7dbf68b3879d6a1c00248a355274ca9b1a4a34cc4f801428a7b50171053ecb41b07c61d2be3e9c4262210ad47455e8b28             2528 main/binary-arm64/Packages
- d23fa59be96c49f45bad5812c70a4b596efbf53afb0ba59906171e067d3ee36ef80a4f4b8b71ff0c78b779576e540e2d7cdc5c7db8615e42bec2c0fb3a32d621             1016 main/binary-arm64/Packages.gz
+ c62aa7b257c537c7572d84d88dd3a392c808388e03ddb3c37c4ed7b8abd166d8d24012ec3a7b37970bb1c5a193dd6bc31de9244fb4ced825152eb0a9f694cf83             3794 main/binary-amd64/Packages
+ c697672f1586f559bd3ae4df0d625a82d61abe57982e8a0b4723e9e408768b399f2652cf7945c3046f6885f5e0a48f89d4a14b6885fe4c749737635029cf1ea4             1213 main/binary-amd64/Packages.gz
+ 55e31cff27339d79224f076a2948d2a0d53c966c9fddab330c75d121723d4999dba8301847c9832781dff180d5e890b5602243f639acb9a73cd18e3ced439f30             3794 main/binary-arm64/Packages
+ 728f463e7d651e28c77ad758149a8e3899f2508b8a3b4affd76e8f2d9cf01d5e5b1d33270a4298cdb7df00686616097c4ea53c620556dd422dbc374fbe8c5b45             1215 main/binary-arm64/Packages.gz
